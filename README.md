@@ -55,7 +55,7 @@ The project includes a full Redux API testing suite built with Vitest.
 To run the tests:
 ```bash
 cd frontend
-npm run test
+npm run test 
 ```
 
 **Results:**
