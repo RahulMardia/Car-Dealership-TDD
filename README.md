@@ -19,7 +19,7 @@ AutoInventory is a state-of-the-art, glassmorphism-themed web application design
 1. Open a terminal and navigate to the backend directory:
    ```bash
    cd backend
-   ```
+   ``` 
 2. Install dependencies:
    ```bash
    npm install
