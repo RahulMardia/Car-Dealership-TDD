@@ -1,7 +1,7 @@
 # AutoInventory - Dealership Command Center
 
 AutoInventory is a state-of-the-art, glassmorphism-themed web application designed for car dealerships to manage their inventory seamlessly. Built with a Test-Driven Development (TDD) approach, it features robust Redux state management, a secure Admin portal, and an aesthetic dark-mode UI.
- 
+  
 ## Features
 - **Admin Command Center**: Full CRUD (Create, Read, Update, Delete) for vehicle inventory.
 - **Glassmorphism UI**: High-end, premium visual aesthetics designed using Tailwind CSS and `lucide-react`.
